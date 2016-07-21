@@ -5,28 +5,40 @@ Build Variants(Flavors)
 If you want to manage your dependencies and signing configurations, please configure build variants to create different versions of your app from a single project.
 
 1.	Create a Project and Demo Module (Change Demo Module’s Activity to DemoMainActivity)
-1)	Add Flavors
-`productFlavors {`
-    `full {`
+        1)	Add Flavors
+
+
+
+   `  full {
+
         `applicationId "common.tpd.android.samsungpay.com.gradlesetting"`
+
         `minSdkVersion 21`
+
         `versionCode = 1`
+
         `manifestPlaceholders = [launchActivityName: "common.tpd.android.samsungpay.com.demo.MainActivity", launchAppName: "GradleDemo"]`
+
     `}`
 
-
     `demoFW {`
+
         `applicationId "common.tpd.android.samsungpay.com.demo"`
+
         `minSdkVersion 19`
+
         `versionCode = 4`
+
         `manifestPlaceholders = [launchActivityName: "common.tpd.android.samsungpay.com.demo", launchAppName: "Demo"]`
+
     `}`
 `}`
 
 
+
 2.	Add manifestPlaceholders in defaultConfig
 
-  `  manifestPlaceholders =  [launchActivityName: "common.tpd.android.samsungpay.com.demo.MainActivity", launchAppName: "GradleDemo"]`
+`    manifestPlaceholders =  [launchActivityName: "common.tpd.android.samsungpay.com.demo.MainActivity", launchAppName: "GradleDemo"]`
 
 3.	Open Build Variants , select Different Build Variant and Run project to see the difference
 
