@@ -7,22 +7,23 @@ If you want to manage your dependencies and signing configurations, please confi
 1.Create a Project and Demo Module (Change Demo Module’s Activity to DemoMainActivity)
         1)	Add Flavors
 
-productFlavors {
-###     full {
-`###         applicationId "common.tpd.android.samsungpay.com.gradlesetting"`
-`###         minSdkVersion 21`
-`###         versionCode = 1`
-`###         manifestPlaceholders = [launchActivityName: "common.tpd.android.samsungpay.com.demo.MainActivity", launchAppName: "GradleDemo"]`
-`###     }`
+				productFlavors {
+					full {
+						applicationId "common.tpd.android.samsungpay.com.gradlesetting"
+						minSdkVersion 21
+						versionCode = 1
+						manifestPlaceholders = [launchActivityName: "common.tpd.android.samsungpay.com.demo.MainActivity", launchAppName: "GradleDemo"]
+					}
 
 
-`###     demoFW {`
-`###         applicationId "common.tpd.android.samsungpay.com.demo"`
-`###         minSdkVersion 19`
-`###         versionCode = 4`
-`###         manifestPlaceholders = [launchActivityName: "common.tpd.android.samsungpay.com.demo", launchAppName: "Demo"]`
-`###     }`
-`### }`
+					demoFW {
+						applicationId "common.tpd.android.samsungpay.com.demo"
+						minSdkVersion 19
+						versionCode = 4
+						manifestPlaceholders = [launchActivityName: "common.tpd.android.samsungpay.com.demo", launchAppName: "Demo"]
+					}
+				}
+
 
 
 
