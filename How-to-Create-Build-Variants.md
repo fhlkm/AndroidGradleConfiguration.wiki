@@ -40,6 +40,7 @@ If you want to manage your dependencies and signing configurations, please confi
 
 `    manifestPlaceholders =  [launchActivityName: "common.tpd.android.samsungpay.com.demo.MainActivity", launchAppName: "GradleDemo"]`
 
+
 3.	Open Build Variants , select Different Build Variant and Run project to see the difference
 
 
