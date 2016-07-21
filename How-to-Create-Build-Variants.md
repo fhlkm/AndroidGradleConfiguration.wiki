@@ -4,7 +4,7 @@ Gradle is used in Android studio. Most of the time we use gradle just for adding
 Build Variants(Flavors)
 If you want to manage your dependencies and signing configurations, please configure build variants to create different versions of your app from a single project.
 
-1.	Create a Project and Demo Module (Change Demo Module’s Activity to DemoMainActivity)
+1. Create a Project and Demo Module (Change Demo Module’s Activity to DemoMainActivity)
         1)	Add Flavors
 
 
